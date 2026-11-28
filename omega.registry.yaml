@@ -31,6 +31,7 @@ clients:
     features:
       admin-features: true
       invoicing: true
+      tagging: false
     effects_allowed:
     - email
     - text

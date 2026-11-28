@@ -13,9 +13,6 @@ lines:
   branch: demo
   match: 4\.0\.\d+
 deployments:
-- id: default
-  kind: pre-production
-  base_url: https://kaui-qa-demo.up.railway.app
 - id: qa
   kind: pre-production
   base_url: https://kaui-qa-demo.up.railway.app
@@ -23,11 +20,6 @@ deployments:
   kind: pre-production
   base_url: https://kaui-uat-demo.up.railway.app
 clients:
-- id: default
-  name: default
-  links:
-  - id: default_default
-    deployment: default
 - id: client-a
   name: Client A
   links:

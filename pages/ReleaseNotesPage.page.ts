@@ -9,7 +9,7 @@ export class ReleaseNotesPage {
   private readonly whatSNewHeading: Locator;
 
   constructor(private readonly page: Page) {
-    this.whatSNewHeading = page.getByRole('heading', { name: 'What\\\'s new' });
+    this.whatSNewHeading = page.getByRole('heading', { name: 'What\'s new' });
   }
 
   async expectLoaded(): Promise<void> {

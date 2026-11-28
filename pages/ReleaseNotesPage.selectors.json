@@ -8,6 +8,10 @@
       "candidates": [
         {
           "strategy": "getByRole",
+          "value": "heading[name=What's new]"
+        },
+        {
+          "strategy": "getByRole",
           "value": "heading[name=What\\'s new]"
         }
       ]

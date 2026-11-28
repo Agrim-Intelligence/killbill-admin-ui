@@ -5,8 +5,12 @@ vendor:
     tests_live_in: separate-repo
 lines:
 - id: default
+  status: retired
+  branch: demo
+- id: '4.0'
   status: active
   branch: demo
+  match: 4\.0\.\d+
 deployments:
 - id: default
   kind: pre-production

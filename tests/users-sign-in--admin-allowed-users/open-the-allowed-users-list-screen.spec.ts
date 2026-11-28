@@ -3,7 +3,7 @@ import { UsersSignInPage } from "../../pages/UsersSignInPage.page";
 import { AdminAllowedUsersPage } from "../../pages/AdminAllowedUsersPage.page";
 import { usersSignInAdminAllowedUsersData } from "../../data/users-sign-in--admin-allowed-users/open-the-allowed-users-list-screen.data";
 
-test("Open the allowed users list screen", { tag: ["@id:t_be675a37", "@feature:core", "@needs-feature"], annotation: [{ type: "issue", description: "unlinked" }, { type: "side-effects", description: "none" }] }, async ({ page }) => {
+test("Open the allowed users list screen", { tag: ["@id:t_be675a37", "@feature:admin-features", "@needs-feature"], annotation: [{ type: "issue", description: "unlinked" }, { type: "side-effects", description: "none" }] }, async ({ page }) => {
   await page.goto("/");
   const usersSignInPage = new UsersSignInPage(page);
   const adminAllowedUsersPage = new AdminAllowedUsersPage(page);

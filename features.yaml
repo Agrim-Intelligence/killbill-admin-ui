@@ -75,3 +75,4 @@ features:
     title: Monitor background queues
   merge-webhook-check:
     title: Check merge webhook timing
+    retired_in: '0'

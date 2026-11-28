@@ -65,3 +65,5 @@ clients:
       partner: disabled
       email: disabled
       payment: disabled
+    accounts:
+    - admin

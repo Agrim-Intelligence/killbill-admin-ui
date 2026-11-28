@@ -60,4 +60,3 @@ clients:
       payment: disabled
     accounts:
     - admin
-    - viewer

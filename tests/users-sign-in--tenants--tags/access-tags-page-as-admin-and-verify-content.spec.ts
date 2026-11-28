@@ -4,7 +4,7 @@ import { TenantsPage } from "../../pages/TenantsPage.page";
 import { TagsPage } from "../../pages/TagsPage.page";
 import { usersSignInTenantsTagsData } from "../../data/users-sign-in--tenants--tags/access-tags-page-as-admin-and-verify-content.data";
 
-test("Access Tags page as admin and verify content", { tag: ["@id:t_72289915", "@feature:core", "@needs-feature"], annotation: [{ type: "issue", description: "unlinked" }, { type: "side-effects", description: "none" }] }, async ({ page }) => {
+test("Access Tags page as admin and verify content", { tag: ["@id:t_72289915", "@feature:tagging", "@needs-feature"], annotation: [{ type: "issue", description: "unlinked" }, { type: "side-effects", description: "none" }] }, async ({ page }) => {
   await page.goto("/");
   const usersSignInPage = new UsersSignInPage(page);
   const tenantsPage = new TenantsPage(page);

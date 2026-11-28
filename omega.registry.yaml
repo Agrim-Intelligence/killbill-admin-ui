@@ -63,4 +63,4 @@ clients:
       email: disabled
       payment: disabled
     accounts:
-    - admin
+    - viewer

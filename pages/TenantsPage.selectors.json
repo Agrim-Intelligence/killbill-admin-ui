@@ -11,6 +11,15 @@
           "value": "button[name=Save]"
         }
       ]
+    },
+    "kbTenantIdLocator": {
+      "intent": "The control labelled \"#kb_tenant_id\" on the page",
+      "candidates": [
+        {
+          "strategy": "locator",
+          "value": "#kb_tenant_id"
+        }
+      ]
     }
   }
 }

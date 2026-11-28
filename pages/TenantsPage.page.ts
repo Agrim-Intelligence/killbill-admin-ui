@@ -7,9 +7,19 @@ export class TenantsPage {
 
   /** The submit button on the sign-in form */
   private readonly saveButton: Locator;
+  /** The control labelled "#kb_tenant_id" on the page */
+  private readonly kbTenantIdLocator: Locator;
 
   constructor(private readonly page: Page) {
     this.saveButton = page.getByRole('button', { name: 'Save' });
+    this.kbTenantIdLocator = page.locator('#kb_tenant_id');
+  }
+
+  async tenants(kbTenantId: string): Promise<void> {
+    await test.step('tenants()', async () => {
+      await this.kbTenantIdLocator.selectOption(kbTenantId);
+      await this.saveButton.click();
+    }, { box: true });
   }
 
   async save(): Promise<void> {

@@ -1,3 +1,35 @@
 {
-  "account_id": "set-by-hand-off"
+  "account_id": "set-by-hand-off",
+  "admin-manages-tags.adminNavigatesToTheTagsPageAndVerifiesItsHeading.password": {
+    "credential": "admin"
+  },
+  "admin-manages-tags.adminNavigatesToTheTagsPageAndVerifiesItsHeading.username": "admin",
+  "users-sign-in-page3--tenants--admin-allowed-users.adminSeesTheirUserInTheAllowedUsersList.password": {
+    "credential": "admin"
+  },
+  "users-sign-in-page3--tenants--admin-allowed-users.adminSeesTheirUserInTheAllowedUsersList.username": "admin",
+  "users-sign-in-page3--tenants--users-sign-in--accounts-new-page2--accoun-8be26536.createANewCustomerAccount.password": {
+    "credential": "admin"
+  },
+  "users-sign-in-page3--tenants--users-sign-in--accounts-new-page2--accoun-8be26536.createANewCustomerAccount.username": "admin",
+  "users-sign-in-page3--tenants--users-sign-in--accounts-new-page2--accoun-8be26536.createAndFindACustomerAccount.password": {
+    "credential": "admin"
+  },
+  "users-sign-in-page3--tenants--users-sign-in--accounts-new-page2--accoun-8be26536.createAndFindACustomerAccount.username": "admin",
+  "users-sign-in-page3--tenants--users-sign-in--accounts.adminSignsInAndViewsAccountsList.password": {
+    "credential": "admin"
+  },
+  "users-sign-in-page3--tenants--users-sign-in--accounts.adminSignsInAndViewsAccountsList.username": "admin",
+  "users-sign-in-page3--tenants--users-sign-in--custom-fields.adminUserViewsCustomFieldsPage.password": {
+    "credential": "admin"
+  },
+  "users-sign-in-page3--tenants--users-sign-in--custom-fields.adminUserViewsCustomFieldsPage.username": "admin",
+  "users-sign-in-page3--tenants--users-sign-in--embedded-page.verifyNavigationToAndContentOfTheEmbeddedPage.password": {
+    "credential": "admin"
+  },
+  "users-sign-in-page3--tenants--users-sign-in--embedded-page.verifyNavigationToAndContentOfTheEmbeddedPage.username": "admin",
+  "users-sign-in-page3--tenants--users-sign-in--tags--tag-definitions--tag-7940549b.createANewTagDefinition.password": {
+    "credential": "admin"
+  },
+  "users-sign-in-page3--tenants--users-sign-in--tags--tag-definitions--tag-7940549b.createANewTagDefinition.username": "admin"
 }

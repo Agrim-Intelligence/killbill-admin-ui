@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Agrim-Intelligence/omega/pre-prod/docs/CONTRACTS/omega-registry.v1.schema.json
+version: 1
+vendor:
+  release_profile:
+    tests_live_in: separate-repo
+lines:
+- id: default
+  status: active
+  branch: demo
+deployments:
+- id: default
+  kind: pre-production
+  base_url: https://kaui-qa-demo.up.railway.app
+- id: qa
+  kind: pre-production
+  base_url: https://kaui-qa-demo.up.railway.app
+- id: uat
+  kind: pre-production
+  base_url: https://kaui-uat-demo.up.railway.app
+clients:
+- id: default
+  name: default
+  links:
+  - id: default_default
+    deployment: default
+- id: client-a
+  name: Client A
+  links:
+  - id: client-a_qa
+    deployment: qa
+- id: client-b
+  name: Client B
+  links:
+  - id: client-b_uat
+    deployment: uat

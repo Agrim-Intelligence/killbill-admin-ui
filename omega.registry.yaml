@@ -2,7 +2,8 @@
 version: 1
 vendor:
   release_profile:
-    tests_live_in: separate-repo
+    tests_live_in: product-repo
+    product_branch_rule: demo
 lines:
 - id: default
   status: retired

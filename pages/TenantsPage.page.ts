@@ -15,15 +15,15 @@ export class TenantsPage {
     this.kbTenantIdLocator = page.locator('#kb_tenant_id');
   }
 
-  async save(): Promise<void> {
-    await test.step('save()', async () => {
+  async tenants(kbTenantId: string): Promise<void> {
+    await test.step('tenants()', async () => {
+      await this.kbTenantIdLocator.selectOption(kbTenantId);
       await this.saveButton.click();
     }, { box: true });
   }
 
-  async tenants(kbTenantId: string): Promise<void> {
-    await test.step('tenants()', async () => {
-      await this.kbTenantIdLocator.selectOption(kbTenantId);
+  async save(): Promise<void> {
+    await test.step('save()', async () => {
       await this.saveButton.click();
     }, { box: true });
   }

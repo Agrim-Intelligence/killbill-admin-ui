@@ -36,3 +36,7 @@ clients:
   links:
   - id: client-b_uat
     deployment: uat
+    features:
+      tagging: true
+      admin-features: true
+      invoicing: true

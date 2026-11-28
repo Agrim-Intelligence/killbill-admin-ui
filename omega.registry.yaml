@@ -54,7 +54,7 @@ clients:
       payments: true
       plugin-management: true
       plugin-pages: true
-      queue-monitoring: false
+      queue-monitoring: true
       queues: true
       sign-in: true
       subscription-management: true

@@ -9,9 +9,13 @@ lines:
   status: retired
   branch: demo
 - id: '4.0'
-  status: active
+  status: maintenance
   branch: demo
   match: 4\.0\.\d+
+- id: '4.1'
+  status: active
+  branch: demo
+  match: 4\.1\.\d+
 deployments:
 - id: qa
   kind: pre-production

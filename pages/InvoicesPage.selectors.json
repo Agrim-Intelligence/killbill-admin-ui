@@ -8,6 +8,10 @@
       "candidates": [
         {
           "strategy": "getByRole",
+          "value": "heading[name=Invoice List]"
+        },
+        {
+          "strategy": "getByRole",
           "value": "heading[name=Invoices]"
         }
       ]

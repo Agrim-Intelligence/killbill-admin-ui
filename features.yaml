@@ -73,3 +73,5 @@ features:
     title: Install and manage plugins
   queue-monitoring:
     title: Monitor background queues
+  merge-webhook-check:
+    title: Check merge webhook timing

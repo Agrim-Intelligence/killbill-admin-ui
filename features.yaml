@@ -1,3 +1,5 @@
 features:
   invoicing:
     title: Invoicing
+  admin-features:
+    title: Admin Features

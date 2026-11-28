@@ -9,7 +9,7 @@ export class InvoicesPage {
   private readonly invoicesHeading: Locator;
 
   constructor(private readonly page: Page) {
-    this.invoicesHeading = page.getByRole('heading', { name: 'Invoices' });
+    this.invoicesHeading = page.getByRole('heading', { name: 'Invoice List' });
   }
 
   async expectLoaded(): Promise<void> {

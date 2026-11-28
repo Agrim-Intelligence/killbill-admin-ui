@@ -1,0 +1,16 @@
+{
+  "contract_version": "1.1.0",
+  "class": "ReleaseNotesPage",
+  "route": "/release-notes",
+  "elements": {
+    "whatSNewHeading": {
+      "intent": "The control labelled \"What\\'s new\" on the page",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "heading[name=What\\'s new]"
+        }
+      ]
+    }
+  }
+}

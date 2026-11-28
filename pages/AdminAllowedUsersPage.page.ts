@@ -7,9 +7,18 @@ export class AdminAllowedUsersPage {
 
   /** The nameTable control on the page */
   private readonly nameTable: Locator;
+  /** The tableControl control on the page */
+  private readonly tableControl: Locator;
 
   constructor(private readonly page: Page) {
     this.nameTable = page.locator('role=table >> internal:has="role=columnheader[name=\\"Name\\"i]" >> role=rowgroup >> internal:has-not="role=columnheader"');
+    this.tableControl = page.getByRole('table');
+  }
+
+  async expectLoaded2(username: string): Promise<void> {
+    await test.step('expectLoaded2()', async () => {
+      await expect(this.tableControl).toContainText(username);
+    }, { box: true });
   }
 
   async expectLoaded(): Promise<void> {

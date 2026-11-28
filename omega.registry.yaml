@@ -28,6 +28,9 @@ clients:
   links:
   - id: client-a_qa
     deployment: qa
+    features:
+      admin-features: true
+      invoicing: true
 - id: client-b
   name: Client B
   links:

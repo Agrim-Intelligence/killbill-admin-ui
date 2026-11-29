@@ -1,0 +1,16 @@
+{
+  "contract_version": "1.1.0",
+  "class": "AdminTenantsPage",
+  "route": "/admin_tenants",
+  "elements": {
+    "tenantsHeading": {
+      "intent": "The control labelled \"Tenants\" on the page",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "heading[name=Tenants]"
+        }
+      ]
+    }
+  }
+}

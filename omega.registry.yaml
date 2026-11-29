@@ -8,3 +8,51 @@ lines:
 - id: default
   status: active
   branch: demo-prod
+deployments:
+- id: qa
+  kind: pre-production
+  base_url: https://kaui-qa-demo.up.railway.app
+- id: uat
+  kind: pre-production
+  base_url: https://kaui-uat-demo.up.railway.app
+clients:
+- id: client-a
+  name: Client A
+  links:
+  - id: client-a_qa
+    deployment: qa
+    features:
+      admin-features: true
+      invoicing: true
+      tagging: false
+    effects_allowed:
+    - email
+    - text
+    - payment
+    - partner
+    outbound_safe:
+      text: disabled
+      partner: disabled
+      email: disabled
+      payment: disabled
+- id: client-b
+  name: Client B
+  links:
+  - id: client-b_uat
+    deployment: uat
+    features:
+      tagging: true
+      admin-features: true
+      invoicing: true
+    effects_allowed:
+    - email
+    - text
+    - payment
+    - partner
+    outbound_safe:
+      text: disabled
+      partner: disabled
+      email: disabled
+      payment: disabled
+    accounts:
+    - viewer

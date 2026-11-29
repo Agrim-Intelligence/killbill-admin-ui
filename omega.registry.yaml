@@ -11,11 +11,21 @@ deployments:
 - id: qa
   kind: pre-production
   base_url: https://kaui-qa-demo.up.railway.app
+- id: uat
+  kind: pre-production
+  base_url: https://kaui-uat-demo.up.railway.app
 clients:
 - id: client-a
   name: Client A
   links:
   - id: client-a_qa
     deployment: qa
+    accounts:
+    - admin
+- id: client-b
+  name: Client B
+  links:
+  - id: client-b_uat
+    deployment: uat
     accounts:
     - admin

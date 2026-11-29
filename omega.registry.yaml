@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Agrim-Intelligence/omega/pre-prod/docs/CONTRACTS/omega-registry.v1.schema.json
+version: 1
+vendor:
+  release_profile:
+    tests_live_in: product-repo
+    product_branch_rule: demo-prod
+lines:
+- id: default
+  status: active
+  branch: demo-prod

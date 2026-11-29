@@ -1,0 +1,16 @@
+{
+  "contract_version": "1.1.0",
+  "class": "HomePage",
+  "route": "/home",
+  "elements": {
+    "invoicesViewAllLink": {
+      "intent": "The control labelled \"View All\" on the page",
+      "candidates": [
+        {
+          "strategy": "locator",
+          "value": "a[href=\"/invoices\"]:has-text(\"View All\")"
+        }
+      ]
+    }
+  }
+}

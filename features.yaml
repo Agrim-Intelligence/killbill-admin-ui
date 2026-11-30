@@ -5,3 +5,5 @@ features:
     title: Admin Features
   tagging:
     title: Tagging
+  payments:
+    title: Payments

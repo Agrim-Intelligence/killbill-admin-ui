@@ -3,21 +3,21 @@
   "class": "TenantsPage",
   "route": "/tenants",
   "elements": {
-    "kbTenantIdLocator": {
-      "intent": "The control labelled \"#kb_tenant_id\" on the page",
-      "candidates": [
-        {
-          "strategy": "locator",
-          "value": "#kb_tenant_id"
-        }
-      ]
-    },
     "saveButton": {
       "intent": "The submit button on the sign-in form",
       "candidates": [
         {
           "strategy": "getByRole",
           "value": "button[name=Save]"
+        }
+      ]
+    },
+    "kbTenantIdLocator": {
+      "intent": "The control labelled \"#kb_tenant_id\" on the page",
+      "candidates": [
+        {
+          "strategy": "locator",
+          "value": "#kb_tenant_id"
         }
       ]
     }

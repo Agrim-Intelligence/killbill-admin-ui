@@ -5,14 +5,14 @@ import { Page, Locator, test } from '@playwright/test';
 export class TenantsPage {
   static readonly route = '/tenants';
 
-  /** The control labelled "#kb_tenant_id" on the page */
-  private readonly kbTenantIdLocator: Locator;
   /** The submit button on the sign-in form */
   private readonly saveButton: Locator;
+  /** The control labelled "#kb_tenant_id" on the page */
+  private readonly kbTenantIdLocator: Locator;
 
   constructor(private readonly page: Page) {
-    this.kbTenantIdLocator = page.locator('#kb_tenant_id');
     this.saveButton = page.getByRole('button', { name: 'Save' });
+    this.kbTenantIdLocator = page.locator('#kb_tenant_id');
   }
 
   async save(kbTenantId: string): Promise<void> {

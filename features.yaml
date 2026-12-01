@@ -7,3 +7,9 @@ features:
     title: Tagging
   payments:
     title: Payments
+  admin-allowed-users:
+    title: Admin Func
+  invoices:
+    title: Invoices
+  tag-definitions:
+    title: Tag Definitions

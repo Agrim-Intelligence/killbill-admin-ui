@@ -21,6 +21,12 @@ export class HomePage {
     this.whatSNewLink = page.getByRole('link', { name: 'What\'s new' });
   }
 
+  async paymentsViewAll(): Promise<void> {
+    await test.step('paymentsViewAll()', async () => {
+      await this.paymentsViewAllLink.click();
+    }, { box: true });
+  }
+
   async whatSNew(): Promise<void> {
     await test.step('whatSNew()', async () => {
       await this.whatSNewLink.click();
@@ -30,12 +36,6 @@ export class HomePage {
   async invoicesViewAll(): Promise<void> {
     await test.step('invoicesViewAll()', async () => {
       await this.invoicesViewAllLink.click();
-    }, { box: true });
-  }
-
-  async paymentsViewAll(): Promise<void> {
-    await test.step('paymentsViewAll()', async () => {
-      await this.paymentsViewAllLink.click();
     }, { box: true });
   }
 

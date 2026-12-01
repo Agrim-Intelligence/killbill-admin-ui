@@ -20,6 +20,15 @@
           "value": "a[href=\"/accounts\"]:has-text(\"View All\")"
         }
       ]
+    },
+    "paymentsViewAllLink": {
+      "intent": "The control labelled \"View All\" on the page",
+      "candidates": [
+        {
+          "strategy": "locator",
+          "value": "a[href=\"/payments\"]:has-text(\"View All\")"
+        }
+      ]
     }
   }
 }

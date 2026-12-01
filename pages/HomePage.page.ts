@@ -9,10 +9,19 @@ export class HomePage {
   private readonly invoicesViewAllLink: Locator;
   /** The control labelled "View All" on the page */
   private readonly accountsViewAllLink: Locator;
+  /** The control labelled "View All" on the page */
+  private readonly paymentsViewAllLink: Locator;
 
   constructor(private readonly page: Page) {
     this.invoicesViewAllLink = page.locator('a[href="/invoices"]:has-text("View All")');
     this.accountsViewAllLink = page.locator('a[href="/accounts"]:has-text("View All")');
+    this.paymentsViewAllLink = page.locator('a[href="/payments"]:has-text("View All")');
+  }
+
+  async paymentsViewAll(): Promise<void> {
+    await test.step('paymentsViewAll()', async () => {
+      await this.paymentsViewAllLink.click();
+    }, { box: true });
   }
 
   async accountsViewAll(): Promise<void> {

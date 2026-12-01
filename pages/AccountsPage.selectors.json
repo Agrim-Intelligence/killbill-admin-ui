@@ -12,6 +12,15 @@
         }
       ],
       "items": "row"
+    },
+    "_68f78de50bfc41a691b7Link": {
+      "intent": "The control labelled \"68f78de5-0bfc-41a6-91b7-\" on the page",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "link[name=68f78de5-0bfc-41a6-91b7-]"
+        }
+      ]
     }
   }
 }

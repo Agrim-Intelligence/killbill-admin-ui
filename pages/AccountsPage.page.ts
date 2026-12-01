@@ -7,9 +7,18 @@ export class AccountsPage {
 
   /** The nameTable control on the page */
   private readonly nameTable: Locator;
+  /** The control labelled "68f78de5-0bfc-41a6-91b7-" on the page */
+  private readonly _68f78de50bfc41a691b7Link: Locator;
 
   constructor(private readonly page: Page) {
     this.nameTable = page.locator('role=table >> internal:has="role=columnheader[name=\\"Name\\"i]" >> role=rowgroup >> internal:has-not="role=columnheader"');
+    this._68f78de50bfc41a691b7Link = page.getByRole('link', { name: '68f78de5-0bfc-41a6-91b7-' });
+  }
+
+  async _68f78de50bfc41a691b7(): Promise<void> {
+    await test.step('_68f78de50bfc41a691b7()', async () => {
+      await this._68f78de50bfc41a691b7Link.click();
+    }, { box: true });
   }
 
   async expectLoaded(): Promise<void> {

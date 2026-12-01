@@ -8,11 +8,16 @@
       "candidates": [
         {
           "strategy": "getByRole",
-          "value": "heading[name=Invoice List]"
-        },
+          "value": "heading[name=Invoices]"
+        }
+      ]
+    },
+    "invoiceListHeading": {
+      "intent": "The control labelled \"Invoice List\" on the page",
+      "candidates": [
         {
           "strategy": "getByRole",
-          "value": "heading[name=Invoices]"
+          "value": "heading[name=Invoice List]"
         }
       ]
     }

@@ -11,11 +11,20 @@ export class HomePage {
   private readonly accountsViewAllLink: Locator;
   /** The control labelled "View All" on the page */
   private readonly paymentsViewAllLink: Locator;
+  /** The control labelled "What's new" on the page */
+  private readonly whatSNewLink: Locator;
 
   constructor(private readonly page: Page) {
     this.invoicesViewAllLink = page.locator('a[href="/invoices"]:has-text("View All")');
     this.accountsViewAllLink = page.locator('a[href="/accounts"]:has-text("View All")');
     this.paymentsViewAllLink = page.locator('a[href="/payments"]:has-text("View All")');
+    this.whatSNewLink = page.getByRole('link', { name: 'What\'s new' });
+  }
+
+  async whatSNew(): Promise<void> {
+    await test.step('whatSNew()', async () => {
+      await this.whatSNewLink.click();
+    }, { box: true });
   }
 
   async invoicesViewAll(): Promise<void> {

@@ -18,6 +18,12 @@ export class HomePage {
     this.paymentsViewAllLink = page.locator('a[href="/payments"]:has-text("View All")');
   }
 
+  async invoicesViewAll(): Promise<void> {
+    await test.step('invoicesViewAll()', async () => {
+      await this.invoicesViewAllLink.click();
+    }, { box: true });
+  }
+
   async paymentsViewAll(): Promise<void> {
     await test.step('paymentsViewAll()', async () => {
       await this.paymentsViewAllLink.click();
@@ -27,12 +33,6 @@ export class HomePage {
   async accountsViewAll(): Promise<void> {
     await test.step('accountsViewAll()', async () => {
       await this.accountsViewAllLink.click();
-    }, { box: true });
-  }
-
-  async invoicesViewAll(): Promise<void> {
-    await test.step('invoicesViewAll()', async () => {
-      await this.invoicesViewAllLink.click();
     }, { box: true });
   }
 }

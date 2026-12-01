@@ -29,6 +29,15 @@
           "value": "a[href=\"/payments\"]:has-text(\"View All\")"
         }
       ]
+    },
+    "whatSNewLink": {
+      "intent": "The control labelled \"What's new\" on the page",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "link[name=What's new]"
+        }
+      ]
     }
   }
 }

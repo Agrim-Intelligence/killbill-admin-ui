@@ -5,7 +5,7 @@ import { HomePage } from "../../pages/HomePage.page";
 import { InvoicesPage } from "../../pages/InvoicesPage.page";
 import { invoicesPageAccessData } from "../../data/invoices-page-access/navigate-to-invoices-page.data";
 
-test("Navigate to Invoices page", { tag: ["@id:t_08b38a03", "@feature:invoicing"], annotation: [{ type: "issue", description: "unlinked" }, { type: "side-effects", description: "none" }] }, async ({ page }) => {
+test("Navigate to Invoices page", { tag: ["@id:t_08b38a03", "@feature:invoicing"], annotation: [{ type: "issue", description: "unlinked" }, { type: "side-effects", description: "tagged" }] }, async ({ page }) => {
   await page.goto("/");
   const usersSignInPage = new UsersSignInPage(page);
   const tenantsPage = new TenantsPage(page);

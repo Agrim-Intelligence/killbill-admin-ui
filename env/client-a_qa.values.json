@@ -17,7 +17,7 @@
   "admin-tenant-administration-page.adminSuccessfullyAccessesTheTenantsPage.password": {
     "credential": "admin"
   },
-  "invoices-page-access.navigateToInvoicesPage.kbTenantId": "Acme Test Tenant",
+  "invoices-page-access.navigateToInvoicesPage.kbTenantId": "Default Test Tenant",
   "invoices-page-access.navigateToInvoicesPage.password": {
     "credential": "admin"
   },
@@ -45,7 +45,7 @@
   "users-sign-in--tenants--home.navigateToWhatSNewPageAfterSignIn.password": {
     "credential": "admin"
   },
-  "users-sign-in--tenants--tags.accessTagsPageAsAdminAndVerifyContent.kbTenantId": "Acme Test Tenant",
+  "users-sign-in--tenants--tags.accessTagsPageAsAdminAndVerifyContent.kbTenantId": "Default Test Tenant",
   "users-sign-in--tenants--tags.accessTagsPageAsAdminAndVerifyContent.password": {
     "credential": "admin"
   },

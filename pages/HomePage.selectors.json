@@ -38,6 +38,24 @@
           "value": "link[name=What's new]"
         }
       ]
+    },
+    "bannerControl": {
+      "intent": "The bannerControl control on the page",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "banner"
+        }
+      ]
+    },
+    "getStartedHeading": {
+      "intent": "The control labelled \"Get Started\" on the page",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "heading[name=Get Started]"
+        }
+      ]
     }
   }
 }

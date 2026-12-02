@@ -5,14 +5,3 @@ features:
     title: Admin Features
   tagging:
     title: Tagging
-  allowed-users-4-0:
-    title: Allowed Users (4.0 line)
-    retired_in: "4.1.0"
-  allowed-users-4-1:
-    title: Allowed Users (4.1 line)
-    introduced_in: "4.1.0"
-settings:
-  currency:
-    type: enum
-    values: [EUR, USD]
-# fleet test omega#10784 (temporary)

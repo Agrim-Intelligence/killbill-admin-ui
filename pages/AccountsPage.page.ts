@@ -12,6 +12,12 @@ export class AccountsPage {
     this.nameTable = page.locator('role=table >> internal:has="role=columnheader[name=\\"Name\\"i]" >> role=rowgroup >> internal:has-not="role=columnheader"');
   }
 
+  async openFirstLinkInNameTable(): Promise<void> {
+    await test.step('openFirstLinkInNameTable()', async () => {
+      await this.nameTable.getByRole('link').first().click();
+    }, { box: true });
+  }
+
   async expectLoaded(): Promise<void> {
     await test.step('expectLoaded()', async () => {
       await expect(this.nameTable.getByRole('row')).not.toHaveCount(0);

@@ -9,6 +9,10 @@
         {
           "strategy": "locator",
           "value": "role=table >> internal:has=\"role=columnheader[name=\\\"Name\\\"i]\" >> role=rowgroup >> internal:has-not=\"role=columnheader\""
+        },
+        {
+          "strategy": "locator",
+          "value": "role=table >> internal:has=\"role=columnheader[name=\\\"Name\\\"i]\" >> internal:has=\"role=columnheader[name=\\\"Account id\\\"i]\" >> internal:has=\"role=columnheader[name=\\\"External key\\\"i]\" >> role=rowgroup >> internal:has-not=\"role=columnheader\""
         }
       ],
       "items": "row"

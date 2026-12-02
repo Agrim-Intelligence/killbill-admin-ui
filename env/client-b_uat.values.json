@@ -1,4 +1,25 @@
 {
+  "admin-access-to-custom.adminNavigatesToCustomFieldsPage.password": {
+    "credential": "admin"
+  },
+  "admin-access-to-embedded.adminSignsInAndNavigatesToTheEmbeddedPage.password": {
+    "credential": "admin"
+  },
+  "admin-access-to-payments.adminNavigatesToPaymentsPage.password": {
+    "credential": "admin"
+  },
+  "admin-access-to-tag.adminNavigatesToTagDefinitionsPage.password": {
+    "credential": "admin"
+  },
+  "admin-access-to-what.adminViewsWhatSNewPage.password": {
+    "credential": "admin"
+  },
+  "admin-account-management.adminViewsCustomerAccountsList.password": {
+    "credential": "admin"
+  },
+  "admin-tenant-administration-page.adminSuccessfullyAccessesTheTenantsPage.password": {
+    "credential": "admin"
+  },
   "invoices-page-access.navigateToInvoicesPage.kbTenantId": "Acme Test Tenant",
   "invoices-page-access.navigateToInvoicesPage.password": {
     "credential": "admin"

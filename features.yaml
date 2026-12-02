@@ -15,3 +15,4 @@ settings:
   currency:
     type: enum
     values: [EUR, USD]
+# fleet test omega#10784 (temporary)

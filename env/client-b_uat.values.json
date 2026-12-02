@@ -1,4 +1,22 @@
 {
+  "admin-access-to-custom.adminNavigatesToCustomFieldsPage.password": {
+    "credential": "admin"
+  },
+  "admin-access-to-embedded.adminSignsInAndNavigatesToTheEmbeddedPage.password": {
+    "credential": "admin"
+  },
+  "admin-access-to-payments.adminNavigatesToPaymentsPage.password": {
+    "credential": "admin"
+  },
+  "admin-access-to-tag.adminNavigatesToTagDefinitionsPage.password": {
+    "credential": "admin"
+  },
+  "admin-account-management.adminViewsCustomerAccountsList.password": {
+    "credential": "admin"
+  },
+  "admin-tenant-administration-page.adminSuccessfullyAccessesTheTenantsPage.password": {
+    "credential": "admin"
+  },
   "invoices-page-access.navigateToInvoicesPage.kbTenantId": "Acme Test Tenant",
   "invoices-page-access.navigateToInvoicesPage.password": {
     "credential": "admin"
@@ -12,9 +30,27 @@
     "credential": "admin"
   },
   "users-sign-in--tenants--admin-allowed-users.adminSeesTheirUserInTheAllowedUsersList.username": "admin",
+  "users-sign-in--tenants--home--accounts.adminSignsInNavigatesToAccountsListAndOpensAnAccount.password": {
+    "credential": "admin"
+  },
+  "users-sign-in--tenants--home--invoices.navigateToTheInvoiceListAsAnAdminUser.password": {
+    "credential": "admin"
+  },
+  "users-sign-in--tenants--home.adminUserAccessesThePaymentsScreenZone.password": {
+    "credential": "admin"
+  },
+  "users-sign-in--tenants--home.adminUserSignsInAndNavigatesToPayments.password": {
+    "credential": "admin"
+  },
+  "users-sign-in--tenants--home.navigateToWhatSNewPageAfterSignIn.password": {
+    "credential": "admin"
+  },
   "users-sign-in--tenants--tags.accessTagsPageAsAdminAndVerifyContent.kbTenantId": "Acme Test Tenant",
   "users-sign-in--tenants--tags.accessTagsPageAsAdminAndVerifyContent.password": {
     "credential": "admin"
   },
-  "users-sign-in--tenants--tags.accessTagsPageAsAdminAndVerifyContent.username": "admin"
+  "users-sign-in--tenants--tags.accessTagsPageAsAdminAndVerifyContent.username": "admin",
+  "users-sign-in--tenants.theKpmScreenLoads.password": {
+    "credential": "admin"
+  }
 }

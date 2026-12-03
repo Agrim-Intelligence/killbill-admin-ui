@@ -21,6 +21,15 @@
           "value": "link[name=68f78de5-0bfc-41a6-91b7-]"
         }
       ]
+    },
+    "foundRecordRow": {
+      "intent": "The table row of the record the run looked up",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "row"
+        }
+      ]
     }
   }
 }

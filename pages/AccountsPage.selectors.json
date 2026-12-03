@@ -8,10 +8,23 @@
       "candidates": [
         {
           "strategy": "locator",
+          "value": "role=table >> internal:has=\"role=columnheader[name=/^Name(?: *: *activate to .*)?$/i]\" >> role=rowgroup >> internal:has-not=\"role=columnheader\""
+        },
+        {
+          "strategy": "locator",
           "value": "role=table >> internal:has=\"role=columnheader[name=\\\"Name\\\"i]\" >> role=rowgroup >> internal:has-not=\"role=columnheader\""
         }
       ],
       "items": "row"
+    },
+    "foundRecordRow": {
+      "intent": "The table row of the record the run looked up",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "row"
+        }
+      ]
     }
   }
 }

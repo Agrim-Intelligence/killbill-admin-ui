@@ -1,0 +1,16 @@
+{
+  "contract_version": "1.1.0",
+  "class": "CustomFieldsNewPage",
+  "route": "/custom_fields/new",
+  "elements": {
+    "saveFieldButton": {
+      "intent": "The submit button on the sign-in form",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "button[name=Save Field]"
+        }
+      ]
+    }
+  }
+}

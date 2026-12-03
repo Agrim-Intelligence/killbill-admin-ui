@@ -36,3 +36,5 @@ clients:
       admin-features: true
       invoicing: true
       tagging: true
+    effects_allowed: []
+    outbound_safe: {}

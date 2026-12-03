@@ -29,6 +29,15 @@
           "value": "textbox[name=Username]"
         }
       ]
+    },
+    "logInToYourAccountHeading": {
+      "intent": "The control labelled \"Log in to your account\" on the page",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "heading[name=Log in to your account]"
+        }
+      ]
     }
   }
 }

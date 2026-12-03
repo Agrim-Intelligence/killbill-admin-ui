@@ -64,3 +64,4 @@ clients:
       payment: disabled
     accounts:
     - viewer
+# adopted by Omega f9e5c8f4c7e22852e668ef87fcae1ab94f490d61

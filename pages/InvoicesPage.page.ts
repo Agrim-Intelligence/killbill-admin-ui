@@ -7,14 +7,17 @@ export class InvoicesPage {
 
   /** The control labelled "Invoices" on the page */
   private readonly invoicesHeading: Locator;
+  /** The control labelled "Invoice List" on the page */
+  private readonly invoiceListHeading: Locator;
 
   constructor(private readonly page: Page) {
     this.invoicesHeading = page.getByRole('heading', { name: 'Invoice List' });
+    this.invoiceListHeading = page.getByRole('heading', { name: 'Invoice List' });
   }
 
   async expectLoaded(): Promise<void> {
     await test.step('expectLoaded()', async () => {
-      await expect(this.invoicesHeading).toBeVisible();
+      await expect(this.invoiceListHeading).toBeVisible();
     }, { box: true });
   }
 }

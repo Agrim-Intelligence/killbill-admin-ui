@@ -1,0 +1,8 @@
+@id:t_fbc32861 @issue:KAN-59
+Feature: Support opens customer account from accounts list
+  Scenario: Support opens account default-test-003 from the accounts list
+    Given I navigate to "https://kaui-qa-demo.up.railway.app"
+    When I sign in as "admin" with the configured password
+    When I open the Accounts page at "/accounts"
+    When I open the account with external key "default-test-003"
+    Then The account page shows the name "Default Test 003"

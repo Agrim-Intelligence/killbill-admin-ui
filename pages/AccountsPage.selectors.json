@@ -12,6 +12,15 @@
         }
       ],
       "items": "row"
+    },
+    "foundRecordRow": {
+      "intent": "The table row of the record the run looked up",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "row"
+        }
+      ]
     }
   }
 }

@@ -27,6 +27,12 @@ export class HomePage {
     this.getStartedHeading = page.getByRole('heading', { name: 'Get Started' });
   }
 
+  async accountsViewAll(): Promise<void> {
+    await test.step('accountsViewAll()', async () => {
+      await this.accountsViewAllLink.click();
+    }, { box: true });
+  }
+
   async expectLoaded(username: string): Promise<void> {
     await test.step('expectLoaded()', async () => {
       await expect(this.bannerControl).toContainText(username);
@@ -54,12 +60,6 @@ export class HomePage {
   async invoicesViewAll(): Promise<void> {
     await test.step('invoicesViewAll()', async () => {
       await this.invoicesViewAllLink.click();
-    }, { box: true });
-  }
-
-  async accountsViewAll(): Promise<void> {
-    await test.step('accountsViewAll()', async () => {
-      await this.accountsViewAllLink.click();
     }, { box: true });
   }
 }

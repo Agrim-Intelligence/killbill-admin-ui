@@ -9,10 +9,19 @@ export class AccountsPage {
   private readonly nameTable: Locator;
   /** The control labelled "68f78de5-0bfc-41a6-91b7-" on the page */
   private readonly _68f78de50bfc41a691b7Link: Locator;
+  /** The table row of the record the run looked up */
+  private readonly foundRecordRow: Locator;
 
   constructor(private readonly page: Page) {
     this.nameTable = page.locator('role=table >> internal:has="role=columnheader[name=\\"Name\\"i]" >> role=rowgroup >> internal:has-not="role=columnheader"');
     this._68f78de50bfc41a691b7Link = page.getByRole('link', { name: '68f78de5-0bfc-41a6-91b7-' });
+    this.foundRecordRow = page.getByRole('row');
+  }
+
+  async accounts(namedRecord: string): Promise<void> {
+    await test.step('accounts()', async () => {
+      await this.foundRecordRow.filter({ hasText: namedRecord }).getByRole('link').click();
+    }, { box: true });
   }
 
   async _68f78de50bfc41a691b7(): Promise<void> {

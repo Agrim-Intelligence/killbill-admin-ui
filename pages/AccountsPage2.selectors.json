@@ -1,0 +1,25 @@
+{
+  "contract_version": "1.1.0",
+  "class": "AccountsPage2",
+  "route": "/accounts/{record}",
+  "elements": {
+    "breadcrumbNavigation": {
+      "intent": "The control labelled \"Breadcrumb\" on the page",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "navigation[name=Breadcrumb]"
+        }
+      ]
+    },
+    "bodyLocator": {
+      "intent": "The control labelled \"body\" on the page",
+      "candidates": [
+        {
+          "strategy": "locator",
+          "value": "body"
+        }
+      ]
+    }
+  }
+}

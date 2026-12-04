@@ -10,7 +10,7 @@ test("Admin sees their user in the Allowed Users list", { tag: ["@id:t_f4e0b092"
   const tenantsPage = new TenantsPage(page);
   const adminAllowedUsersPage = new AdminAllowedUsersPage(page);
   await usersSignInPage.signIn(usersSignInTenantsAdminAllowedUsersData.adminSeesTheirUserInTheAllowedUsersList.username, usersSignInTenantsAdminAllowedUsersData.adminSeesTheirUserInTheAllowedUsersList.password);
-  await tenantsPage.save();
+  await tenantsPage.tenants(usersSignInTenantsAdminAllowedUsersData.adminSeesTheirUserInTheAllowedUsersList.kbTenantId);
   await page.goto("/admin_allowed_users");
   await expect(page).toHaveURL("/admin_allowed_users");
   await adminAllowedUsersPage.expectLoaded2(usersSignInTenantsAdminAllowedUsersData.adminSeesTheirUserInTheAllowedUsersList.username);

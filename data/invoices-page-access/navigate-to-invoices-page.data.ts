@@ -3,6 +3,6 @@ const PASSWORD_VARIABLE = "TARGET_APP_PASSWORD";
 
 export const invoicesPageAccessData = testData({
   "invoices-page-access": {
-    navigateToInvoicesPage: { username: "admin", password: credential(), kbTenantId: "Acme Test Tenant" },
+    navigateToInvoicesPage: { username: "admin", password: credential(), kbTenantId: "Default Test Tenant" },
   },
 }, PASSWORD_VARIABLE);

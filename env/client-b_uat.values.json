@@ -1,5 +1,5 @@
 {
-  "invoices-page-access.navigateToInvoicesPage.kbTenantId": "Acme Test Tenant",
+  "invoices-page-access.navigateToInvoicesPage.kbTenantId": "Default Test Tenant",
   "invoices-page-access.navigateToInvoicesPage.password": {
     "credential": "admin"
   },
@@ -12,7 +12,7 @@
     "credential": "admin"
   },
   "users-sign-in--tenants--admin-allowed-users.adminSeesTheirUserInTheAllowedUsersList.username": "admin",
-  "users-sign-in--tenants--tags.accessTagsPageAsAdminAndVerifyContent.kbTenantId": "Acme Test Tenant",
+  "users-sign-in--tenants--tags.accessTagsPageAsAdminAndVerifyContent.kbTenantId": "Default Test Tenant",
   "users-sign-in--tenants--tags.accessTagsPageAsAdminAndVerifyContent.password": {
     "credential": "admin"
   },

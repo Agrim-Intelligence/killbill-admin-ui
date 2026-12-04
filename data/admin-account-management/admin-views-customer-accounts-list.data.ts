@@ -3,6 +3,6 @@ const PASSWORD_VARIABLE = "TARGET_APP_PASSWORD";
 
 export const adminAccountManagementData = testData({
   "admin-account-management": {
-    adminViewsCustomerAccountsList: { username: "admin", password: credential() },
+    adminViewsCustomerAccountsList: { username: "admin", password: credential(), kbTenantId: "Default Test Tenant" },
   },
 }, PASSWORD_VARIABLE);

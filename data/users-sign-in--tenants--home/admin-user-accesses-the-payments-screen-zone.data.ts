@@ -3,6 +3,6 @@ const PASSWORD_VARIABLE = "TARGET_APP_PASSWORD";
 
 export const usersSignInTenantsHomeData = testData({
   "users-sign-in--tenants--home": {
-    adminUserAccessesThePaymentsScreenZone: { username: "admin", password: credential(), kbTenantId: "Acme Test Tenant" },
+    adminUserAccessesThePaymentsScreenZone: { username: "admin", password: credential(), kbTenantId: "Default Test Tenant" },
   },
 }, PASSWORD_VARIABLE);

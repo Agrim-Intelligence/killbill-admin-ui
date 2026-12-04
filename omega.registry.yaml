@@ -6,8 +6,16 @@ vendor:
     product_branch_rule: demo-prod
 lines:
 - id: default
+  status: retired
+  branch: demo-prod
+- id: '4.0'
+  status: maintenance
+  branch: demo-prod
+  match: 4\.0\.\d+
+- id: '4.1'
   status: active
   branch: demo-prod
+  match: 4\.1\.\d+
 deployments:
 - id: qa
   kind: pre-production

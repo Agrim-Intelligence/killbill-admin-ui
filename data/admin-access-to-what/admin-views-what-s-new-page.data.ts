@@ -3,6 +3,6 @@ const PASSWORD_VARIABLE = "TARGET_APP_PASSWORD";
 
 export const adminAccessToWhatData = testData({
   "admin-access-to-what": {
-    adminViewsWhatSNewPage: { username: "admin", password: credential(), kbTenantId: "Acme Test Tenant" },
+    adminViewsWhatSNewPage: { username: "admin", password: credential(), kbTenantId: "Default Test Tenant" },
   },
 }, PASSWORD_VARIABLE);

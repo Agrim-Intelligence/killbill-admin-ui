@@ -8,6 +8,10 @@
       "candidates": [
         {
           "strategy": "locator",
+          "value": "role=table >> internal:has=\"role=columnheader[name=/^Name(?: *: *activate to .*)?$/i]\" >> role=rowgroup >> internal:has-not=\"role=columnheader\""
+        },
+        {
+          "strategy": "locator",
           "value": "role=table >> internal:has=\"role=columnheader[name=\\\"Name\\\"i]\" >> role=rowgroup >> internal:has-not=\"role=columnheader\""
         }
       ],

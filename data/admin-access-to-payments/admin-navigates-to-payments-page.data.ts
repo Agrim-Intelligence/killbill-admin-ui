@@ -3,6 +3,6 @@ const PASSWORD_VARIABLE = "TARGET_APP_PASSWORD";
 
 export const adminAccessToPaymentsData = testData({
   "admin-access-to-payments": {
-    adminNavigatesToPaymentsPage: { username: "admin", password: credential() },
+    adminNavigatesToPaymentsPage: { username: "admin", password: credential(), kbTenantId: "Default Test Tenant" },
   },
 }, PASSWORD_VARIABLE);

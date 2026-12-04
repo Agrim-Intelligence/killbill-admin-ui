@@ -10,7 +10,7 @@ test("Admin navigates to Custom Fields page", { tag: ["@id:t_6de3a89d", "@featur
   const tenantsPage = new TenantsPage(page);
   const customFieldsPage = new CustomFieldsPage(page);
   await usersSignInPage.signIn(adminAccessToCustomData.adminNavigatesToCustomFieldsPage.username, adminAccessToCustomData.adminNavigatesToCustomFieldsPage.password);
-  await tenantsPage.save();
+  await tenantsPage.tenants(adminAccessToCustomData.adminNavigatesToCustomFieldsPage.kbTenantId);
   await page.goto("/custom_fields");
   await customFieldsPage.expectLoaded();
   // Then 1

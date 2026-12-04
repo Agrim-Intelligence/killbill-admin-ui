@@ -11,7 +11,7 @@ test("Admin views customer accounts list", { tag: ["@id:t_c5de37eb", "@feature:a
   const accountsPage = new AccountsPage(page);
   await usersSignInPage.signIn(adminAccountManagementData.adminViewsCustomerAccountsList.username, adminAccountManagementData.adminViewsCustomerAccountsList.password);
   await page.goto("/accounts");
-  await tenantsPage.save();
+  await tenantsPage.tenants(adminAccountManagementData.adminViewsCustomerAccountsList.kbTenantId);
   await page.goto("/accounts");
   // Then 1
   await accountsPage.expectLoaded();

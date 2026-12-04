@@ -10,7 +10,7 @@ test("Admin navigates to Payments page", { tag: ["@id:t_dd5d3110", "@feature:inv
   const tenantsPage = new TenantsPage(page);
   const paymentsPage = new PaymentsPage(page);
   await usersSignInPage.signIn(adminAccessToPaymentsData.adminNavigatesToPaymentsPage.username, adminAccessToPaymentsData.adminNavigatesToPaymentsPage.password);
-  await tenantsPage.save();
+  await tenantsPage.tenants(adminAccessToPaymentsData.adminNavigatesToPaymentsPage.kbTenantId);
   await page.goto("/payments");
   // Then 1
   await expect(page).toHaveURL("/payments");

@@ -11,7 +11,7 @@ export class AdminAllowedUsersPage {
   private readonly tableControl: Locator;
 
   constructor(private readonly page: Page) {
-    this.nameTable = page.locator('role=table >> internal:has="role=columnheader[name=\\"Name\\"i]" >> role=rowgroup >> internal:has-not="role=columnheader"');
+    this.nameTable = page.locator('role=table >> internal:has="role=columnheader[name=/^Name(?: *: *activate to .*)?$/i]" >> role=rowgroup >> internal:has-not="role=columnheader"');
     this.tableControl = page.getByRole('table');
   }
 

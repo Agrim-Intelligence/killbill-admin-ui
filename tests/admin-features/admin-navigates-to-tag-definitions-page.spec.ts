@@ -10,7 +10,7 @@ test("Admin navigates to Tag Definitions page", { tag: ["@id:t_214f11b3", "@feat
   const tenantsPage = new TenantsPage(page);
   const tagDefinitionsPage = new TagDefinitionsPage(page);
   await usersSignInPage.signIn(adminAccessToTagData.adminNavigatesToTagDefinitionsPage.username, adminAccessToTagData.adminNavigatesToTagDefinitionsPage.password);
-  await tenantsPage.save();
+  await tenantsPage.tenants(adminAccessToTagData.adminNavigatesToTagDefinitionsPage.kbTenantId);
   await page.goto("/tag_definitions");
   // Then 1
   await expect(page).toHaveURL("/tag_definitions");

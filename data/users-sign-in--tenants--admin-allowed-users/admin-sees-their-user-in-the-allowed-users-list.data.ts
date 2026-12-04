@@ -3,6 +3,6 @@ const PASSWORD_VARIABLE = "TARGET_APP_PASSWORD";
 
 export const usersSignInTenantsAdminAllowedUsersData = testData({
   "users-sign-in--tenants--admin-allowed-users": {
-    adminSeesTheirUserInTheAllowedUsersList: { username: "admin", password: credential() },
+    adminSeesTheirUserInTheAllowedUsersList: { username: "admin", password: credential(), kbTenantId: "Default Test Tenant" },
   },
 }, PASSWORD_VARIABLE);

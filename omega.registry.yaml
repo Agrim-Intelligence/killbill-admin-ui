@@ -25,6 +25,8 @@ clients:
       admin-features: true
       invoicing: true
       tagging: false
+    effects_allowed: []
+    outbound_safe: {}
 - id: client-b
   name: Client B
   links:
@@ -34,3 +36,5 @@ clients:
       admin-features: true
       invoicing: true
       tagging: true
+    effects_allowed: []
+    outbound_safe: {}

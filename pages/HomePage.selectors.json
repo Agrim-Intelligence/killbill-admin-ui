@@ -11,6 +11,15 @@
           "value": "a[href=\"/invoices\"]:has-text(\"View All\")"
         }
       ]
+    },
+    "accountsViewAllLink": {
+      "intent": "The control labelled \"View All\" on the page",
+      "candidates": [
+        {
+          "strategy": "locator",
+          "value": "a[href=\"/accounts\"]:has-text(\"View All\")"
+        }
+      ]
     }
   }
 }

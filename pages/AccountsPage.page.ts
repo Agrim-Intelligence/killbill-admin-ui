@@ -7,9 +7,18 @@ export class AccountsPage {
 
   /** The nameTable control on the page */
   private readonly nameTable: Locator;
+  /** The table row of the record the run looked up */
+  private readonly foundRecordRow: Locator;
 
   constructor(private readonly page: Page) {
-    this.nameTable = page.locator('role=table >> internal:has="role=columnheader[name=\\"Name\\"i]" >> role=rowgroup >> internal:has-not="role=columnheader"');
+    this.nameTable = page.locator('role=table >> internal:has="role=columnheader[name=/^Name(?: *: *activate to .*)?$/i]" >> role=rowgroup >> internal:has-not="role=columnheader"');
+    this.foundRecordRow = page.getByRole('row');
+  }
+
+  async accounts(namedRecord: string): Promise<void> {
+    await test.step('accounts()', async () => {
+      await this.foundRecordRow.filter({ hasText: namedRecord }).getByRole('link').click();
+    }, { box: true });
   }
 
   async expectLoaded(): Promise<void> {

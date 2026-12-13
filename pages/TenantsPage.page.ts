@@ -11,7 +11,7 @@ export class TenantsPage {
   private readonly kbTenantIdLocator: Locator;
 
   constructor(private readonly page: Page) {
-    this.saveButton = page.getByRole('button', { name: 'Save' });
+    this.saveButton = page.getByRole('button', { name: 'Continue' });
     this.kbTenantIdLocator = page.locator('#kb_tenant_id');
   }
 

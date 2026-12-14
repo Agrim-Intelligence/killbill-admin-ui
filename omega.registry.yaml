@@ -23,6 +23,9 @@ deployments:
 - id: uat
   kind: pre-production
   base_url: https://kaui-uat-demo.up.railway.app
+- id: qa2
+  kind: pre-production
+  base_url: https://kaui-qa-c-demo.up.railway.app
 clients:
 - id: client-a
   name: Client A
@@ -64,3 +67,8 @@ clients:
       payment: disabled
     accounts:
     - viewer
+- id: client-c
+  name: Client C
+  links:
+  - id: client-c_qa2
+    deployment: qa2

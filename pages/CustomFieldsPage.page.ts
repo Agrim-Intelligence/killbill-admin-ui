@@ -9,7 +9,7 @@ export class CustomFieldsPage {
   private readonly customFieldsHeading: Locator;
 
   constructor(private readonly page: Page) {
-    this.customFieldsHeading = page.getByRole('heading', { name: 'Custom Fields' });
+    this.customFieldsHeading = page.getByRole('heading', { name: 'Custom Field List' });
   }
 
   async expectLoaded(): Promise<void> {

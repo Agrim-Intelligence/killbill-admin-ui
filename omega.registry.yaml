@@ -73,9 +73,9 @@ clients:
   - id: client-c_qa2
     deployment: qa2
     features:
-      tagging: true
-      invoicing: true
       admin-features: true
+      invoicing: true
+      tagging: false
     effects_allowed:
     - email
     - text

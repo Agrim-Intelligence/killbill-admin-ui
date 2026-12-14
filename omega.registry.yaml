@@ -69,3 +69,17 @@ clients:
   links:
   - id: client-c_qa
     deployment: qa
+    features:
+      tagging: true
+      admin-features: true
+      invoicing: true
+    effects_allowed:
+    - email
+    - text
+    - payment
+    - partner
+    outbound_safe:
+      text: disabled
+      payment: disabled
+      partner: disabled
+      email: disabled

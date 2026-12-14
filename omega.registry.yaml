@@ -64,22 +64,3 @@ clients:
       payment: disabled
     accounts:
     - viewer
-- id: client-c
-  name: Client C
-  links:
-  - id: client-c_qa
-    deployment: qa
-    features:
-      admin-features: true
-      invoicing: true
-      tagging: true
-    effects_allowed:
-    - email
-    - text
-    - payment
-    - partner
-    outbound_safe:
-      text: disabled
-      partner: disabled
-      email: disabled
-      payment: disabled

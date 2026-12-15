@@ -19,6 +19,9 @@ deployments:
 - id: uat
   kind: pre-production
   base_url: https://kaui-uat-demo.up.railway.app
+- id: qa2
+  kind: pre-production
+  base_url: https://kaui-qa-c-demo.up.railway.app
 clients:
 - id: client-a
   name: Client A
@@ -60,4 +63,8 @@ clients:
       payment: disabled
     accounts:
     - viewer
-# adopted by Omega cffd939ff4e319cc82de7446c51ba6ca97b3e6ef
+- id: client-c
+  name: Client C
+  links:
+  - id: client-c_qa2
+    deployment: qa2

@@ -30,6 +30,9 @@
     "credential": "admin"
   },
   "users-sign-in--tenants--admin-allowed-users.adminSeesTheirUserInTheAllowedUsersList.username": "admin",
+  "users-sign-in--tenants--home--accounts--accounts-page2.viewAccountDetailsForDefaultTest002.password": {
+    "credential": "admin"
+  },
   "users-sign-in--tenants--home--accounts.adminSignsInNavigatesToAccountsListAndOpensAnAccount.password": {
     "credential": "admin"
   },
@@ -43,6 +46,9 @@
     "credential": "admin"
   },
   "users-sign-in--tenants--home.navigateToWhatSNewPageAfterSignIn.password": {
+    "credential": "admin"
+  },
+  "users-sign-in--tenants--home.verifyAUserCanLogInWithValidCredentials.password": {
     "credential": "admin"
   },
   "users-sign-in--tenants--tags.accessTagsPageAsAdminAndVerifyContent.kbTenantId": "Default Test Tenant",

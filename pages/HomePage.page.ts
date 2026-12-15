@@ -17,6 +17,8 @@ export class HomePage {
   private readonly bannerControl: Locator;
   /** The control labelled "Get Started" on the page */
   private readonly getStartedHeading: Locator;
+  /** The control labelled "Plugins Install and uninstall" on the page */
+  private readonly pluginsInstallAndUninstallLink: Locator;
 
   constructor(private readonly page: Page) {
     this.invoicesViewAllLink = page.locator('a[href="/invoices"]:has-text("View All")');
@@ -25,6 +27,13 @@ export class HomePage {
     this.whatSNewLink = page.getByRole('link', { name: 'What\'s new' });
     this.bannerControl = page.getByRole('banner');
     this.getStartedHeading = page.getByRole('heading', { name: 'Get Started' });
+    this.pluginsInstallAndUninstallLink = page.getByRole('link', { name: 'Plugins Install and uninstall' });
+  }
+
+  async pluginsInstallAndUninstall(): Promise<void> {
+    await test.step('pluginsInstallAndUninstall()', async () => {
+      await this.pluginsInstallAndUninstallLink.click();
+    }, { box: true });
   }
 
   async accountsViewAll(): Promise<void> {

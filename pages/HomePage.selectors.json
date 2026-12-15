@@ -56,6 +56,15 @@
           "value": "heading[name=Get Started]"
         }
       ]
+    },
+    "pluginsInstallAndUninstallLink": {
+      "intent": "The control labelled \"Plugins Install and uninstall\" on the page",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "link[name=Plugins Install and uninstall]"
+        }
+      ]
     }
   }
 }

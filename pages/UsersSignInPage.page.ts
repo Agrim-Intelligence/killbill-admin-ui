@@ -21,17 +21,17 @@ export class UsersSignInPage {
     this.logInToYourAccountHeading = page.getByRole('heading', { name: 'Log in to your account' });
   }
 
-  async expectLoaded(): Promise<void> {
-    await test.step('expectLoaded()', async () => {
-      await expect(this.logInToYourAccountHeading).toBeVisible();
-    }, { box: true });
-  }
-
   async signIn(username: string, password: string): Promise<void> {
     await test.step('signIn()', async () => {
       await this.usernameTextbox.fill(username);
       await this.passwordTextbox.fill(password);
       await this.signInButton.click();
+    }, { box: true });
+  }
+
+  async expectLoaded(): Promise<void> {
+    await test.step('expectLoaded()', async () => {
+      await expect(this.logInToYourAccountHeading).toBeVisible();
     }, { box: true });
   }
 }

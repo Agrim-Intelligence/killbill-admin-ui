@@ -1,0 +1,16 @@
+{
+  "contract_version": "1.1.0",
+  "class": "KpmPage",
+  "route": "/kpm",
+  "elements": {
+    "pluginManagerHeading": {
+      "intent": "The control labelled \"Plugin Manager\" on the page",
+      "candidates": [
+        {
+          "strategy": "getByRole",
+          "value": "heading[name=Plugin Manager]"
+        }
+      ]
+    }
+  }
+}
